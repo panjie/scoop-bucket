@@ -6,7 +6,7 @@
 
 ```powershell
 scoop bucket add panjie https://github.com/panjie/scoop-bucket
-scoop install mods
+scoop install panjie/mods
 ```
 
 The bucket contains Windows x64 and ARM64 release builds from
