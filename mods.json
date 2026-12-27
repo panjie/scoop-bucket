@@ -5,10 +5,12 @@
   "autoupdate": {
     "architecture": {
       "64bit": {
-        "url": "https://github.com/panjie/mods/releases/download/v$version/mods_$version_Windows_x86_64.zip"
+        "url": "https://github.com/panjie/mods/releases/download/v$version/mods_$version_Windows_x86_64.zip",
+        "extract_dir": "mods_$version_Windows_x86_64"
       },
       "arm64": {
-        "url": "https://github.com/panjie/mods/releases/download/v$version/mods_$version_Windows_arm64.zip"
+        "url": "https://github.com/panjie/mods/releases/download/v$version/mods_$version_Windows_arm64.zip",
+        "extract_dir": "mods_$version_Windows_arm64"
       }
     },
     "hash": {
@@ -16,9 +18,7 @@
       "url": "https://github.com/panjie/mods/releases/download/v$version/checksums.txt"
     }
   },
-  "checkver": {
-    "github": "https://github.com/panjie/mods"
-  },
+  "checkver": "github",
   "license": "MIT",
   "architecture": {
     "64bit": {
