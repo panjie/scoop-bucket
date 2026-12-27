@@ -1,0 +1,36 @@
+{
+  "description": "AI agent for your terminal",
+  "homepage": "https://github.com/panjie/mods",
+  "version": "5.5.0",
+  "autoupdate": {
+    "architecture": {
+      "64bit": {
+        "url": "https://github.com/panjie/mods/releases/download/v$version/mods_$version_Windows_x86_64.zip"
+      },
+      "arm64": {
+        "url": "https://github.com/panjie/mods/releases/download/v$version/mods_$version_Windows_arm64.zip"
+      }
+    },
+    "hash": {
+      "regex": "$sha256\\s+$basename",
+      "url": "https://github.com/panjie/mods/releases/download/v$version/checksums.txt"
+    }
+  },
+  "checkver": {
+    "github": "https://github.com/panjie/mods"
+  },
+  "license": "MIT",
+  "architecture": {
+    "64bit": {
+      "extract_dir": "mods_5.5.0_Windows_x86_64",
+      "url": "https://github.com/panjie/mods/releases/download/v5.5.0/mods_5.5.0_Windows_x86_64.zip",
+      "hash": "2eacb864bfa5f4be9429047d0885be5c9058e0929cb7a2365b8f3efb2d6d4877"
+    },
+    "arm64": {
+      "extract_dir": "mods_5.5.0_Windows_arm64",
+      "url": "https://github.com/panjie/mods/releases/download/v5.5.0/mods_5.5.0_Windows_arm64.zip",
+      "hash": "01dbe38942dd10675cb3bf6c571ed4332d404595d2a2345058087897e278d282"
+    }
+  },
+  "bin": "mods.exe"
+}
